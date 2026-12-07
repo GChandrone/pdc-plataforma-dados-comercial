@@ -1,9 +1,9 @@
 # Dependências de desenvolvimento, teste e CI (versões fixadas; atualizadas via Dependabot).
 -e ./extrator
 -e ./erp_simulado
-pytest==9.0.3
-pytest-cov==6.0.0
-pyspark==3.5.9
-ruff==0.17.2
+pytest==9.2.0
+pytest-cov==6.3.0
+pyspark==3.5.10
+ruff==0.17.6
 bandit[toml]==1.9.4
 pre-commit==3.8.0
